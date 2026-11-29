@@ -6,7 +6,7 @@
 
 **Do they work with all DLCs?** Yes.
 
-**Multiplayer / servers?** EXMOD data mods: install on the host/server. PAK mods: every player and the server need the `.pak`.
+**Multiplayer / servers?** EXMOD data mods: install on the host/server. PAK mods and mods with Blueprints (such as Linked Storage): the server and every player need the same version.
 
 **Will they break on a game update?** Sometimes a patch renames things. I update mods after major patches — if one breaks, [open an issue](https://github.com/AgentKush/Icarus-mods/issues).
 
