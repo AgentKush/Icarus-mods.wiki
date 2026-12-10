@@ -1,6 +1,6 @@
 # AgentKush's Icarus Mods — Wiki
 
-**57 free mods** for *Icarus: First Cohort*. Browse them all on the **[mod website](https://agentkush.github.io/Icarus-mods/)**.
+**56 free mods** for *Icarus: First Cohort*. Browse them all on the **[mod website](https://agentkush.github.io/Icarus-mods/)**.
 
 ## Guides
 - **[[Installation Guide]]** — installing mods (EXMODZ + PAK)
